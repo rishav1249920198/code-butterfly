@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code to Butterfly — 3D Particle Morphogenesis</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="reel-stage">
+      <!-- Top ~55%: macOS Preview Window -->
+      <section class="preview-window" aria-label="3D Particle Butterfly Preview">
+        <header class="mac-bar">
+          <div class="traffic-lights">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="mac-title">morpho_butterfly.py — Output</div>
+          <div class="mac-spacer"></div>
+        </header>
+        <div class="canvas-wrap">
+          <canvas id="butterfly-canvas"></canvas>
+        </div>
+      </section>
+
+      <!-- Bottom ~45%: Authentic Dark VS Code Window -->
+      <section class="vscode-window" aria-label="Visual Studio Code">
+        <header class="vsc-titlebar">
+          <div class="vsc-menu">
+            <span class="vsc-logo"></span>
+            <span>File</span>
+            <span>Edit</span>
+            <span>Selection</span>
+            <span>View</span>
+            <span>Go</span>
+            <span>Run</span>
+          </div>
+          <div class="vsc-win-title">morpho_butterfly.py - Visual Studio Code</div>
+          <div class="vsc-controls">
+            <span>&#8212;</span>
+            <span>&#9633;</span>
+            <span>&#10005;</span>
+          </div>
+        </header>
+
+        <div class="vsc-body">
+          <aside class="vsc-activity">
+            <div class="act-icon active" title="Explorer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+              </svg>
+            </div>
+            <div class="act-icon" title="Search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="11" cy="11" r="7"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+            </div>
+            <div class="act-icon" title="Source Control">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/>
+                <path d="M6 9v6a3 3 0 0 0 3 3h6"/>
+              </svg>
+            </div>
+            <div class="act-icon" title="Run and Debug">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polygon points="6 4 20 12 6 20 6 4"/>
+              </svg>
+            </div>
+          </aside>
+
+          <div class="vsc-editor-col">
+            <div class="vsc-tabs">
+              <div class="vsc-tab active">
+                <span class="py-badge">PY</span>
+                <span>morpho_butterfly.py</span>
+                <span class="tab-close">&#10005;</span>
+              </div>
+              <div class="vsc-tab">
+                <span>wing_physics.glsl</span>
+              </div>
+            </div>
+            <div class="vsc-breadcrumb">
+              src &rsaquo; creatures &rsaquo; morpho_butterfly.py &rsaquo; <span>MorphoSwarm</span>
+            </div>
+
+            <div class="vsc-code-wrap">
+              <div class="vsc-lines" id="vsc-lines"></div>
+              <pre class="vsc-code" id="vsc-code"><code id="code-output"></code><span class="cursor"></span></pre>
+              <div class="vsc-minimap" id="vsc-minimap"></div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="vsc-statusbar">
+          <div class="sb-left">
+            <span class="sb-remote">&#10095;&#10094;</span>
+            <span>main*</span>
+            <span>0 &#9888; 0</span>
+          </div>
+          <div class="sb-right">
+            <span id="sb-pos">Ln 1, Col 1</span>
+            <span>Spaces: 4</span>
+            <span>UTF-8</span>
+            <span>Python 3.14</span>
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
